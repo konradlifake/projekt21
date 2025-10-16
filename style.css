@@ -1,0 +1,9 @@
+#sigma1 {
+    text-transform: capitalize;
+}
+#sigma2 {
+    text-transform: uppercase;
+}
+#sigma3 {
+    text-transform: lowercase;
+}
